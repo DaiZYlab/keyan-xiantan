@@ -16,6 +16,17 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP30: 搞钱与管钱</title>
+      <link>https://www.xiaoyuzhoufm.com/episode/6b1f2cfe1cf81347ed909612</link>
+      <description>这一期聊两件事：搞钱和管钱。前半段是 Dr Dai 掏心窝分享的 R01 申请秘籍——科学问题要强、研究手段要创新、初步数据要扎实、团队要互补，外加四点体会；后半段是他自己动手做的实验室项目预算模拟器，让科研经费管理像看仪表盘一样直观。</description>
+      <pubDate>Mon, 14 Dec 2026 00:03:00 GMT</pubDate>
+      <enclosure url="https://DaiZYlab.github.io/keyan-xiantan/gaoqian-guanqian.mp3" length="6006654" type="audio/mpeg" />
+      <guid>urn:keyan-xiantan:gaoqian-guanqian</guid>
+      <itunes:duration>374</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://DaiZYlab.github.io/keyan-xiantan/gaoqian-guanqian.jpg" />
+    </item>
+    <item>
       <title>EP29: 给刚入职博士后的建议</title>
       <link>https://www.xiaoyuzhoufm.com/episode/6b15a1fc1cf81347ed84cb3e</link>
       <description>这期聊 Dr Dai 在知乎的回答：对刚入职的博士后有哪些建议/经验？第一年技术上做深、视野上做宽、心里装着未来独立；第二年开始为自己写基金申请；博后是最后一次有人兜底；以及五条避坑清单。</description>
